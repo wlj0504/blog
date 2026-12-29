@@ -1,4 +1,4 @@
-﻿baseURL = "https://wlj0504.github.io/blog/"
+﻿baseURL = "https://ledongjing.is-a.dev/blog/"
 locale = "zh-cn"
 title = "东京乐的博客"
 theme = "PaperMod"
@@ -58,11 +58,11 @@ theme = "PaperMod"
 
 [params.homeInfoParams]
   Title = "东京乐的博客"
-  Content = "记录个人成长、学术探索、生活经历与思想变化。每学期至少一篇回忆录。学术主页在 [ledongjing.me](https://wlj0504.github.io/)。"
+  Content = "记录个人成长、学术探索、生活经历与思想变化。每学期至少一篇回忆录。学术主页在 [ledongjing.me](https://ledongjing.is-a.dev/)。"
 
 [[menu.main]]
   name = "学术主页"
-  url = "https://wlj0504.github.io/"
+  url = "https://ledongjing.is-a.dev/"
   weight = 80
 
 [markup.goldmark.extensions.passthrough]
@@ -70,4 +70,5 @@ theme = "PaperMod"
   [markup.goldmark.extensions.passthrough.delimiters]
     block = [['\[', '\]'], ['$$', '$$']]
     inline = [['\(', '\)'], ['$','$']]
+
 
