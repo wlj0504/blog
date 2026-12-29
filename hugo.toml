@@ -1,0 +1,57 @@
+﻿baseURL = "https://blog.ledongjing.me/"
+locale = "zh-cn"
+title = "东京乐的博客"
+theme = "PaperMod"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  defaultTheme = "auto"
+  ShowToc = true
+  TocOpen = false
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowShareButtons = false
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+
+[[menu.main]]
+  name = "回忆录"
+  url = "/categories/回忆录/"
+  weight = 10
+[[menu.main]]
+  name = "数学"
+  url = "/categories/数学/"
+  weight = 20
+[[menu.main]]
+  name = "科研"
+  url = "/categories/科研/"
+  weight = 30
+[[menu.main]]
+  name = "生活"
+  url = "/categories/生活/"
+  weight = 40
+[[menu.main]]
+  name = "随想"
+  url = "/categories/随想/"
+  weight = 50
+[[menu.main]]
+  name = "归档"
+  url = "/archives/"
+  weight = 60
+[[menu.main]]
+  name = "搜索"
+  url = "/search/"
+  weight = 70
+
